@@ -51,6 +51,7 @@
 <a href="https://github.com/elbarry42/push_swap">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/push_swape.png)</a>
 <a href="https://github.com/elbarry42/Born2beroot">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/born2beroote.png)</a>
 <a href="https://github.com/elbarry42/python">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/pythonm.png)</a>
+<a href="https://github.com/elbarry42/a-maze-ing">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/a_ma_zinge.png)</a>
 <a href="https://github.com/elbarry42/call-me-maybe">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/call_me_maybee.png)</a>
 <a href="https://github.com/elbarry42/fly-in">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/fly-ine.png)</a>
 <a href="https://github.com/elbarry42/codexion">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/codexionm.png)</a>
