@@ -48,9 +48,14 @@
 <a href="https://github.com/elbarry42/libft">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/libftm.png)</a>
 <a href="https://github.com/elbarry42/ft_printf">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/ft_printfe.png)</a>
 <a href="https://github.com/elbarry42/get_next_line">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/get_next_linem.png)</a>
-<a href="https://github.com/elbarry42/born2beroot">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/born2beroote.png)</a>
 <a href="https://github.com/elbarry42/push_swap">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/push_swape.png)</a>
-<a href="https://github.com/elbarry42/netpractice">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/netpracticee.png?raw=true)</a>
+<a href="https://github.com/elbarry42/Born2beroot">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/born2beroote.png)</a>
+<a href="https://github.com/elbarry42/python">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/pythonm.png)</a>
+<a href="https://github.com/elbarry42/call-me-maybe">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/call_me_maybee.png)</a>
+<a href="https://github.com/elbarry42/fly-in">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/fly-ine.png)</a>
+<a href="https://github.com/elbarry42/codexion">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/codexionm.png)</a>
+<a href="https://github.com/elbarry42/netpractice">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/netpracticee.png)</a>
+<a href="https://github.com/elbarry42/pacman">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/pac-mane.png)</a>
 </div>
 
 ---
