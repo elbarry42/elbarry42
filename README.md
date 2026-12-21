@@ -1,19 +1,15 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Elhadj Amadou Barry – 42 Lyon student – next step: SOC analyst internship, June 2027" width="100%">
+<img src="assets/banner.svg" alt="Elhadj Amadou Barry – 42 Lyon student – next step: cybersecurity internship, June 2027" width="100%">
 
 <br>
 
 <a href="https://www.42lyon.fr/"><img src="https://img.shields.io/badge/42-Lyon-00babc?style=for-the-badge&labelColor=0a1020" alt="42 Lyon"></a>
-<img src="https://img.shields.io/badge/Looking_for-SOC_internship_%C2%B7_June_2027-00babc?style=for-the-badge&labelColor=0a1020" alt="Looking for a SOC internship from June 2027">
+<img src="https://img.shields.io/badge/Looking_for-Cybersecurity_internship_%C2%B7_June_2027-00babc?style=for-the-badge&labelColor=0a1020" alt="Looking for a cybersecurity internship from June 2027">
 <a href="https://www.linkedin.com/in/elhadj-amadou-barry-157b3b385"><img src="https://img.shields.io/badge/LinkedIn-connect-00babc?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1020" alt="LinkedIn"></a>
 
 </div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=elbarry42&show_icons=true&theme=gruvbox&count_private=true" alt="elbarry42's GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elbarry42&hide=java,html,css&layout=compact&theme=radical" alt="Top languages" height="165">
-</p>
 
 ---
 
@@ -21,14 +17,14 @@
 
 Hi, I'm **Elhadj** (`elbarry`), a student in the **Common Core at [42 Lyon](https://www.42lyon.fr/)**. I'm building solid foundations in **Linux, networks, C and Python**, and I'm heading for **cybersecurity**.
 
-- **Next step:** a **4 to 6 month SOC analyst internship**, starting in **June 2027**.
+- **Next step:** a **4 to 6 month cybersecurity internship**, starting in **June 2027**, as a SOC / CERT analyst, security engineer, security or system and network administrator, or pentester.
 - **Long-term goal:** becoming a **cybersecurity engineer**.
 
 ## What I'm working on
 
 - **42 Common Core** projects in C and Python
 - **RAG against the machine**: answering questions about a codebase with retrieval and a local LLM
-- **Linux, networking and security fundamentals**, to prepare for the SOC internship
+- **Linux, networking and security fundamentals**, to prepare for my internship
 
 ## Tools & Technologies
 
@@ -38,15 +34,23 @@ Hi, I'm **Elhadj** (`elbarry`), a student in the **Common Core at [42 Lyon](http
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="40" height="40">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" alt="Debian" title="Debian" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original.svg" alt="SSH" title="SSH" width="40" height="40">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" alt="Hugging Face" title="Hugging Face" width="40" height="40">
 </p>
 
-- **C / Python / Bash**
-- **Linux / Unix** (Debian server setup and hardening)
-- **Networking** (IPv4 addressing, subnetting, routing)
-- **Git & GitHub**, **Make**
-- **GDB / Valgrind**, **flake8 / mypy**
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="NGINX" title="NGINX" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" alt="WordPress" title="WordPress" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" alt="MariaDB" title="MariaDB" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40">
+  <br>
+  <sub>next in the Common Core</sub>
+</p>
 
 ## 42 projects
 
@@ -85,7 +89,7 @@ Hi, I'm **Elhadj** (`elbarry`), a student in the **Common Core at [42 Lyon](http
 
 - **C / Python**
 - **Linux, networks and systems programming**
-- **Cybersecurity** (SOC, blue team)
+- **Cybersecurity** (SOC, security engineering, pentest)
 - **42 & software development**
 
 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/elhadj-amadou-barry-157b3b385)
