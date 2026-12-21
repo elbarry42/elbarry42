@@ -1,48 +1,47 @@
-<div style="display: flex; flex-direction: column; align-items: center; font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #333;">
-  <!-- Ligne contenant les deux stats -->
-  <div style="display: flex; justify-content: center; align-items: center; gap: 20px; margin-bottom: 20px;">
-    <img src="https://github-readme-stats.vercel.app/api?username=elbarry42&show_icons=true&theme=gruvbox&count_private=true" alt="elbarry42's GitHub stats" style="max-width: 400px; max-height: 1500px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);" />
-    
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elbarry42&hide=java,html,css&layout=compact&theme=radical&hide_title=false" alt="Top Languages" style="max-width: 500px; max-height: 1500px; border-radius: 18px; box-shadow: -7px 5px -7px rgba(0, 0, 0, 0.1);" />
-  </div>
+<div align="center">
 
-  <!-- Graphique en dessous -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=elbarry42&theme=xcode&hide_border=true" alt="Activity Graph" style="margin-top: 20px; max-width: 800px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);" />
+<img src="assets/banner.svg" alt="Elhadj Amadou Barry – 42 Lyon student – next step: SOC analyst internship" width="100%">
+
+<br>
+
+<img src="https://img.shields.io/badge/42-Lyon-00babc?style=for-the-badge&labelColor=0a1020" alt="42 Lyon">
+<img src="https://img.shields.io/badge/looking_for-SOC_internship-00babc?style=for-the-badge&labelColor=0a1020" alt="Looking for a SOC internship">
+<a href="https://www.linkedin.com/in/elhadj-amadou-barry-157b3b385"><img src="https://img.shields.io/badge/LinkedIn-connect-00babc?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1020" alt="LinkedIn"></a>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=c,py,bash,linux,git,vscode" alt="C, Python, Bash, Linux, Git, VS Code">
+
 </div>
 
-   <hr style="border: none; height: 1px; background-color: #ccc; margin: 20px 0; width: 100%;">
+## About me
 
-# 👨‍💻 Elhadj Amadou BARRY  |   Student at [**42**](https://www.42lyon.fr/)
+Hi, I'm **Elhadj** (`elbarry`), a student in the **Common Core at 42 Lyon**. I'm building solid foundations in **Linux, networks, C and Python**, and I'm heading for **cybersecurity**.
 
-- Hey 👋, I’m **elbarry**, a student at **42 Lyon** 🎓 passionate about programming and always ready to take on new technical challenges 💻. Currently enrolled in the **Common Core**, I’m developing my skills in **C, C++, and Python**, with a growing interest in **software development, systems programming, and cybersecurity**. 🔐
+- **Next step:** a **4 to 6 month SOC analyst internship** after the Common Core.
+- **Long-term goal:** becoming a **cybersecurity engineer**.
+- **Alongside 42**, I work as a fire safety and security agent (SSIAP 1). Monitoring, spotting anomalies, following procedures and writing incident reports are already part of my daily job.
 
----
+## What I'm working on
 
-## 💡 What I’m currently working on:
-- 🔧 **C & C++ projects** at 42
-- 🐍 **Python projects** — algorithms, data & OOP
-- 🧠 **Algorithms & Systems Programming**
-- 🔐 Exploring **Cybersecurity & Penetration Testing**
+- Finishing the **42 Common Core**: C, Python, systems and networks.
+- **RAG against the machine**: a question-answering system over a codebase, with retrieval and a local LLM.
+- Next, the projects closest to security: **Inception** (Docker) and **the_answer_protocol** (client/server networking).
 
----
+## Skills
 
-## 🚀 Tools & Technologies I use:
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="40" height="40" title="C"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" title="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" title="VS Code"/>
-</p>
-- **C / C++ / Python**
-- **Git & GitHub**
-- **Linux / Unix**
-- **CMake / Make**
-- **SQL / PostgreSQL**
-- **GDB / Valgrind**
+| Area | What I've practiced | Projects |
+| --- | --- | --- |
+| Linux and hardening | Debian server, encrypted LVM, SSH on a custom port, UFW firewall, sudo and password policies, AppArmor | Born2beroot |
+| Networking | IPv4 addressing, subnet masks, gateways, routing | NetPractice |
+| C and concurrency | Memory management, POSIX threads, mutexes, condition variables | libft, codexion |
+| Algorithms | Sorting and complexity, graphs and pathfinding, maze generation | push_swap, fly-in, A-Maze-ing |
+| Python | OOP, type checking, data validation with Pydantic | Python modules, Pac-Man |
+| AI and LLMs | Function calling with constrained decoding | call-me-maybe |
+| Tools | Git, Make, GDB, Valgrind, flake8, mypy | |
 
----
+## 42 projects
 
-### 🧩 42 School Projects
----
 <div align="center">
 
 <a href="https://github.com/elbarry42/libft">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/libftm.png)</a>
@@ -57,40 +56,13 @@
 <a href="https://github.com/elbarry42/codexion">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/codexionm.png)</a>
 <a href="https://github.com/elbarry42/netpractice">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/netpracticee.png)</a>
 <a href="https://github.com/elbarry42/pacman">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/pac-mane.png)</a>
+
 </div>
 
----
+<br>
 
-> *💻 Amateurs code to make it work 🤷‍♂️, masters code so it never breaks 💪🔥🚀.*
-
----
-
-### 🚩 Badges
-<p align="center">
-  <img src="https://img.shields.io/badge/Student%20at%2042-000000?style=for-the-badge&logo=42&logoColor=white" alt="Student at 42"/>
-</p>
-
----
-
-## 📊 GitHub Stats:
 <div align="center">
 
-<a href="https://github.com/elbarry42">
-  <img height="200" src="https://github-readme-streak-stats.herokuapp.com/?user=elbarry42&theme=tokyonight" alt="elbarry42" />
-</a>
+*Amateurs code to make it work, masters code so it never breaks.*
+
 </div>
-
----
-
-## 🤔 Feel free to reach out if you want to chat about:
-- **C / C++ / Python** 💻
-- **Algorithms & Systems Programming** ⚙️
-- **Cybersecurity & Pentesting** 🔐
-- **42 & Software Development** 🚀
-
-### Let’s connect! 🤝
-- [LinkedIn](https://www.linkedin.com/in/elhadj-amadou-barry-157b3b385) 🔗
-
----
-
-✨ Thanks for visiting my profile, and don’t forget to check out my projects! 🚀
