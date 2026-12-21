@@ -15,7 +15,7 @@
 
 ## About me
 
-Hi, I'm **Elhadj** (`elbarry`), a student in the **Common Core at [42 Lyon](https://www.42lyon.fr/)**. I'm building solid foundations in **Linux, networks, C and Python**, and I'm heading for **cybersecurity**.
+Hi, I'm **Elhadj** (`elbarry`), a student in the **Common Core at 42 Lyon**. I'm building solid foundations in **Linux, networks, C and Python**, and I'm heading for **cybersecurity**.
 
 - **Next step:** a **4 to 6 month cybersecurity internship**, starting in **June 2027**, as a SOC / CERT analyst, security engineer, security or system and network administrator, or pentester.
 - **Long-term goal:** becoming a **cybersecurity engineer**.
