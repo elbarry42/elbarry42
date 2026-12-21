@@ -10,49 +10,81 @@
 
 </div>
 
+<br>
 
----
-
-## About me
-
-Hi, I'm **Elhadj** (`elbarry`), a student in the **Common Core at [42 Lyon](https://www.42lyon.fr/)**. I'm building solid foundations in **Linux, networks, C and Python**, and I'm heading for **cybersecurity**.
-
-- **Next step:** a **4 to 6 month cybersecurity internship**, starting in **June 2027**, as a SOC / CERT analyst, security engineer, security or system and network administrator, or pentester.
-- **Long-term goal:** becoming a **cybersecurity engineer**.
-
-## What I'm working on
-
-- **42 Common Core** projects in C and Python
-- **RAG against the machine**: answering questions about a codebase with retrieval and a local LLM
-- **Linux, networking and security fundamentals**, to prepare for my internship
-
-## Tools & Technologies
+<h2 align="center">About me</h2>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" title="C" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" alt="Debian" title="Debian" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original.svg" alt="SSH" title="SSH" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" alt="Hugging Face" title="Hugging Face" width="40" height="40">
+  I'm <b>Elhadj</b>, a student at <b><a href="https://www.42lyon.fr/">42 Lyon</a></b>.<br>
+  I'm building solid foundations in <b>Linux</b>, <b>networks</b>, <b>C</b> and <b>Python</b>, and I'm heading for <b>cybersecurity</b>.
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h3>Next step</h3>
+      A <b>4 to 6 month cybersecurity internship</b><br>
+      starting in <b>June 2027</b><br><br>
+      <sub>SOC / CERT analyst · security engineer · security or system &amp; network administrator · pentester</sub>
+    </td>
+    <td align="center" width="50%">
+      <h3>Long-term goal</h3>
+      Becoming a<br>
+      <b>cybersecurity engineer</b>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h2 align="center">What I'm working on</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <b>42 Common Core</b><br>
+      <sub>C and Python projects,<br>systems and networks</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>RAG against the machine</b><br>
+      <sub>Answering questions about a codebase<br>with retrieval and a local LLM</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Security fundamentals</b><br>
+      <sub>Linux, networking and security basics<br>to prepare for my internship</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h2 align="center">Tools & Technologies</h2>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" title="C" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" alt="Debian" title="Debian" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original.svg" alt="SSH" title="SSH" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="42" height="42">
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="NGINX" title="NGINX" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" alt="WordPress" title="WordPress" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" alt="MariaDB" title="MariaDB" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40">
-  <br>
-  <sub>next in the Common Core</sub>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" alt="Hugging Face" title="Hugging Face" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="NGINX" title="NGINX" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" alt="WordPress" title="WordPress" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" alt="MariaDB" title="MariaDB" width="42" height="42">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="42" height="42">
 </p>
 
-## 42 projects
+<br>
+
+<h2 align="center">42 projects</h2>
 
 <div align="center">
 
@@ -71,25 +103,24 @@ Hi, I'm **Elhadj** (`elbarry`), a student in the **Common Core at [42 Lyon](http
 
 </div>
 
-## GitHub activity
+<br>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=elbarry42&theme=xcode&hide_border=true" alt="Activity graph" width="100%">
+  <a href="https://github.com/elbarry42"><img height="190" src="https://streak-stats.demolab.com/?user=elbarry42&theme=tokyonight" alt="elbarry42's GitHub streak"></a>
+</p>
+
+<br>
+
+<p align="center"><i>Amateurs code to make it work, masters code so it never breaks.</i></p>
+
+<br>
+
+<h2 align="center">Let's talk</h2>
+
+<p align="center">
+  C and Python · Linux, networks and systems programming · cybersecurity (SOC, security engineering, pentest) · 42 and software development
 </p>
 
 <p align="center">
-  <a href="https://github.com/elbarry42"><img height="200" src="https://streak-stats.demolab.com/?user=elbarry42&theme=tokyonight" alt="elbarry42's GitHub streak"></a>
+  <a href="https://www.linkedin.com/in/elhadj-amadou-barry-157b3b385"><b>LinkedIn</b></a>
 </p>
-
----
-
-> *Amateurs code to make it work, masters code so it never breaks.*
-
-### Feel free to reach out if you want to chat about
-
-- **C / Python**
-- **Linux, networks and systems programming**
-- **Cybersecurity** (SOC, security engineering, pentest)
-- **42 & software development**
-
-**Let's connect:** [LinkedIn](https://www.linkedin.com/in/elhadj-amadou-barry-157b3b385)

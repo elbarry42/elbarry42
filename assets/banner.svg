@@ -21,7 +21,7 @@
 
   <!-- identity -->
   <text x="40" y="92" font-size="34" font-weight="700" fill="#f1f5f9">Elhadj Amadou Barry</text>
-  <text x="40" y="126" font-size="17" fill="#8fa3bf">42 Lyon student · Common Core</text>
+  <text x="40" y="126" font-size="17" fill="#8fa3bf">42 Lyon student</text>
   <rect x="40" y="146" width="56" height="3" rx="1.5" fill="#00babc"/>
   <text x="40" y="180" font-size="16" fill="#e2e8f0">Linux · networks · C · Python</text>
   <text x="40" y="206" font-size="16" fill="#00babc" font-weight="600">Next step: cybersecurity internship · June 2027</text>
