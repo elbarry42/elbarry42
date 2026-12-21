@@ -15,16 +15,17 @@
 
 ## About me
 
-Hi, I'm **Elhadj** (`elbarry`), a student in the **Common Core at 42 Lyon**. I'm building solid foundations in **Linux, networks, C and Python**, and I'm heading for **cybersecurity**.
+I'm **Elhadj**, a student at **42 Lyon**, learning computer science through hands-on projects in C, Python, Linux and networking.
+My projects so far (a hardened Linux server, network configuration, multithreaded simulations in C) have led me to one field: **cybersecurity**.
 
-- **Next step:** a **4 to 6 month cybersecurity internship**, starting in **June 2027**, as a SOC / CERT analyst, security engineer, security or system and network administrator, or pentester.
+- **Next step:** a 4 to 6 month **cybersecurity internship** from **June 2027**: SOC / CERT analyst, security engineer, system & network administrator or pentester.
 - **Long-term goal:** becoming a **cybersecurity engineer**.
 
 ## What I'm working on
 
-- **42 Common Core** projects in C and Python
-- **RAG against the machine**: answering questions about a codebase with retrieval and a local LLM
-- **Linux, networking and security fundamentals**, to prepare for my internship
+- **42 Common Core:** *RAG against the machine*, a question-answering system over a codebase, with retrieval and a local LLM.
+- **TryHackMe:** *Pre Security → Cyber Security 101 → SOC Level 1 → Security Engineer*.
+- **Next at 42:** *Inception* (Docker, NGINX, MariaDB) and *the_answer_protocol* (client/server networking from an RFC).
 
 ## Tools & Technologies
 
