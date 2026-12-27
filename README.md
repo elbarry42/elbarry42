@@ -23,9 +23,9 @@ My projects so far (a hardened Linux server, network configuration, multithreade
 
 ## What I'm working on
 
-- **42 Common Core:** *RAG against the machine*, a question-answering system over a codebase, with retrieval and a local LLM.
+- **42 Common Core:** *Inception*, a Docker infrastructure with NGINX over TLS, WordPress and MariaDB, and *the_answer_protocol*, a TCP game server with CLI and GUI clients, built from an RFC.
 - **TryHackMe:** *Pre Security → Cyber Security 101 → SOC Level 1 → Security Engineer*.
-- **Next at 42:** *Inception* (Docker, NGINX, MariaDB) and *the_answer_protocol* (client/server networking from an RFC).
+- **Next at 42:** *tree_nity* (message queue system with IPC and multithreading) and *ft_transcendence*.
 
 ## Tools & Technologies
 
