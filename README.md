@@ -67,6 +67,7 @@ My projects so far (a hardened Linux server, network configuration, multithreade
 <a href="https://github.com/elbarry42/codexion">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/codexionm.png)</a>
 <a href="https://github.com/elbarry42/netpractice">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/netpracticee.png)</a>
 <a href="https://github.com/elbarry42/pacman">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/pac-mane.png)</a>
+<a href="https://github.com/elbarry42/rag-against-the-machine">![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/rag_against_the_machinem.png)</a>
 
 </div>
 
